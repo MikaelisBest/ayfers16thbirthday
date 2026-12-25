@@ -1,0 +1,13 @@
+HOW TO PUBLISH (no coding needed)
+
+1. Open the editor: go to the site address with /#admin on the end
+   (someone else: add /#theirname/admin).
+   Add or change memories, then click Backup > Download content.json.
+2. Replace the content.json in this folder with the one you downloaded.
+3. Go to app.netlify.com/drop and drag THIS whole folder onto the page.
+   First time: sign up free and claim the site so it keeps the same link.
+   Later updates: open your site on Netlify > Deploys > drag this folder in.
+4. Send Ayfer the link. She doesn't download or install anything.
+
+Notes: Drafts are hidden from Ayfer until you untick Draft.
+Keep photos to about 30 or fewer so the page loads quickly.
